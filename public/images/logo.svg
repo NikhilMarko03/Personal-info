@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="nmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" />
+      <stop offset="55%" stop-color="#ff2e93" />
+      <stop offset="100%" stop-color="#ffd60a" />
+    </linearGradient>
+    <linearGradient id="nmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e1065" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#nmBg)" stroke="url(#nmGrad)" stroke-width="3" />
+  <!-- Stylized N + M monogram -->
+  <path
+    d="M16 44V20L27 36V20M27 36L37 20L48 44M37 20V44"
+    stroke="url(#nmGrad)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Creative spark / nib dot -->
+  <circle cx="48" cy="18" r="3" fill="#ffd60a" />
+</svg>
